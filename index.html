@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MelodyMix - Interactive Sidebar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="radio" name="nav" id="nav-home" checked hidden>
+    <input type="radio" name="nav" id="nav-discover" hidden>
+    <input type="radio" name="nav" id="nav-favorites" hidden>
+    <input type="radio" name="nav" id="nav-recent" hidden>
+    <input type="radio" name="nav" id="nav-settings" hidden>
+
+    <input type="checkbox" id="play-state" hidden>
+
+    <div class="app-wrapper">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>MelodyMix</span>
+            </div>
+
+            <nav class="nav-links">
+                <label for="nav-home" class="link home-link">
+                    <i class="fas fa-home"></i> Home
+                </label>
+                <label for="nav-discover" class="link discover-link">
+                    <i class="fas fa-compass"></i> Discover
+                </label>
+                <label for="nav-favorites" class="link favorites-link">
+                    <i class="fas fa-heart"></i> Favorites
+                </label>
+                <label for="nav-recent" class="link recent-link">
+                    <i class="fas fa-clock"></i> Recent
+                </label>
+                <label for="nav-settings" class="link settings-link">
+                    <i class="fas fa-sliders-h"></i> Settings
+                </label>
+            </nav>
+
+            <div class="playlists">
+                <p class="tag">YOUR PLAYLISTS</p>
+                <div class="playlist-item">
+                    <div class="p-icon"><i class="fas fa-fire"></i></div>
+                    <div class="p-text">
+                        <span class="p-title">Top Hits 2024</span>
+                        <span class="p-num">24</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="player-container">
+            <header class="player-top">
+                <h2 id="view-title">Now Playing</h2>
+                <div class="controls-row">
+                    <button class="small-btn"><i class="fas fa-random"></i></button>
+                    <button class="small-btn"><i class="fas fa-step-backward"></i></button>
+                    
+                    <label for="play-state" class="main-play-toggle">
+                        <i class="fas fa-play icon-play"></i>
+                        <i class="fas fa-pause icon-pause"></i>
+                    </label>
+
+                    <button class="small-btn"><i class="fas fa-step-forward"></i></button>
+                    <button class="small-btn"><i class="fas fa-redo"></i></button>
+                </div>
+            </header>
+
+            <div class="track-display">
+                <div class="cover-art">
+                    <img src="https://i.redd.it/dvlx9u7plgi31.png" alt="Taylor Swift Daylight">
+                </div>
+                <div class="track-info">
+                    <h1>Daylight</h1>
+                    <p class="artist">Taylor Swift</p>
+                    <p class="album">Lover</p>
+                </div>
+            </div>
+
+            <footer class="progress-section">
+                <div class="bar-row">
+                    <span>0:57</span>
+                    <div class="bar-bg">
+                        <div class="bar-fill"></div>
+                    </div>
+                    <span>4:38</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+</body>
+</html>

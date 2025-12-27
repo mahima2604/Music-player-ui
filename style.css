@@ -1,0 +1,90 @@
+/* --- PREVIOUS STYLES (Keep these) --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body, html { height: 100%; width: 100%; overflow: hidden; }
+.app-wrapper { display: flex; width: 100vw; height: 100vh; background: #fff; }
+
+.sidebar { width: 280px; padding: 40px; border-right: 1px solid #f0f0f0; }
+.logo { font-size: 24px; font-weight: bold; color: #a855f7; margin-bottom: 50px; display: flex; align-items: center; gap: 12px; }
+
+/* Sidebar Item Base Style */
+.link {
+    padding: 15px;
+    margin-bottom: 8px;
+    color: #64748b;
+    cursor: pointer;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    transition: 0.2s;
+}
+.link i { margin-right: 15px; width: 20px; }
+.link:hover { background: #f8fafc; }
+
+/* --- SIDEBAR ACTIVE LOGIC --- */
+
+/* Home Active */
+#nav-home:checked ~ .app-wrapper .home-link {
+    background: #f5f3ff;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* Discover Active */
+#nav-discover:checked ~ .app-wrapper .discover-link {
+    background: #f5f3ff;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* Favorites Active */
+#nav-favorites:checked ~ .app-wrapper .favorites-link {
+    background: #f5f3ff;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* Recent Active */
+#nav-recent:checked ~ .app-wrapper .recent-link {
+    background: #f5f3ff;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* Settings Active */
+#nav-settings:checked ~ .app-wrapper .settings-link {
+    background: #f5f3ff;
+    color: #a855f7;
+    font-weight: 600;
+}
+
+/* --- PLAY/PAUSE LOGIC (Keep from previous) --- */
+.main-play-toggle {
+    width: 55px; height: 55px;
+    background: linear-gradient(135deg, #a855f7, #6366f1);
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    color: white; cursor: pointer; box-shadow: 0 8px 15px rgba(168, 85, 247, 0.3);
+}
+.icon-pause { display: none; }
+#play-state:checked ~ .app-wrapper .icon-play { display: none; }
+#play-state:checked ~ .app-wrapper .icon-pause { display: block; }
+
+/* --- REMAINING LAYOUT STYLES --- */
+.tag { font-size: 11px; color: #cbd5e1; font-weight: 800; margin-top: 40px; margin-bottom: 20px; }
+.playlist-item { display: flex; align-items: center; background: #f8fafc; padding: 12px; border-radius: 12px; }
+.p-icon { width: 35px; height: 35px; background: #fee2e2; color: #ef4444; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 12px; }
+.p-title { font-size: 13px; font-weight: 600; display: block; }
+.p-num { font-size: 11px; color: #94a3b8; }
+.player-container { flex: 1; padding: 40px 60px; display: flex; flex-direction: column; }
+.player-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+.controls-row { display: flex; align-items: center; gap: 15px; }
+.small-btn { border: none; background: white; width: 40px; height: 40px; border-radius: 50%; color: #64748b; cursor: pointer; }
+.track-display { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.cover-art img { width: 420px; height: 360px; border-radius: 20px; object-fit: cover; box-shadow: 0 15px 35px rgba(0,0,0,0.1); margin-bottom: 25px; }
+.track-info h1 { font-size: 32px; color: #1e293b; }
+.artist { font-size: 18px; color: #64748b; margin: 5px 0; }
+.album { font-size: 14px; color: #cbd5e1; }
+.progress-section { margin-top: auto; }
+.bar-row { display: flex; align-items: center; gap: 20px; color: #94a3b8; font-size: 14px; }
+.bar-bg { flex: 1; height: 6px; background: #f1f5f9; border-radius: 10px; overflow: hidden; }
+.bar-fill { width: 40%; height: 100%; background: linear-gradient(to right, #f472b6, #a855f7); }
